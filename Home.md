@@ -11,5 +11,6 @@
 
 
 ### Modul 2:
-* 
-* 
+* CRUD
+
+### Final Project
