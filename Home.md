@@ -6,9 +6,9 @@
 * [Instalasi Laravel](https://github.com/Algoritma-dan-Pemrograman-ITS/LBE-2024/wiki/Modul-0#instalasi-laravel)
 
 ### Modul 1:
-* 
-* 
-*
+* Routing
+* MVC
+
 
 ### Modul 2:
 * 
