@@ -1,8 +1,8 @@
-Hi
+Hari ini kita akan mencoba membuat sebuah website blog
+* melakukan CRUD pada postingan
+* relasi 1:N post dan category
 
-# Buat proyek baru
-
-# Connect Database sqlite
+## Connect Database sqlite
 1. Pastikan terdapat file <code>database/database.sqlite</code>
 2. Lakukan konfigurasi pada <code>.env</code> jika menggunakan .sqlite
 ```php
@@ -13,6 +13,6 @@ DB_CONNECTION=sqlite
 # DB_USERNAME=root
 # DB_PASSWORD=
 ```
-# Migration
+## Migration
 
-# Eloquent ORM
+## Eloquent ORM
