@@ -7,11 +7,12 @@
 * [Instalasi Laravel](https://github.com/Algoritma-dan-Pemrograman-ITS/LBE-2024/wiki/Modul-0#instalasi-laravel)
 
 ### Modul 1:
-* Routing
-* MVC
+* [Routing](https://github.com/Algoritma-dan-Pemrograman-ITS/LBE-2024/wiki/Modul-1#routing)
+* [MVC (Model - View - Controller)](https://github.com/Algoritma-dan-Pemrograman-ITS/LBE-2024/wiki/Modul-1#konsep-mvc-model---view---controller)
 
 
 ### Modul 2:
 * CRUD
 
 ### Final Project
+* [Kunjing disini](https://github.com/Algoritma-dan-Pemrograman-ITS/LBE-2024/wiki/Final-Project)
