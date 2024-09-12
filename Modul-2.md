@@ -20,3 +20,16 @@ DB_CONNECTION=sqlite
 ## Migration
 
 ## Eloquent ORM
+
+# CRUD
+Dalam pemrograman komputer, Create, Read, Update, dan Delete (CRUD) adalah empat operasi dasar penyimpanan persisten. CRUD juga terkadang digunakan untuk mendeskripsikan konvensi interface pengguna yang memfasilitasi tampilan, pencarian, dan perubahan informasi menggunakan formulir dan laporan berbasis komputer.
+
+CRUD adalah empat fungsi dasar yang seharusnya dapat dilakukan oleh sebuah model.
+
+## Create
+Dapat juga diartikan sebagai fungsi menulis (Write). Dengan kata lain, penambahan data ke dalam database ditampung dalam fungsi ini, sehingga fungsi ini biasa menggunakan method POST.
+
+## Fungsi Create
+Biasanya digunakan untuk menampilkan form yang diisi untuk memasukkan data.
+
+1. Tulis kode pada fungsi create()
