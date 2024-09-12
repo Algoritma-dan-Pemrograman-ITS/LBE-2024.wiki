@@ -18,6 +18,7 @@ DB_CONNECTION=sqlite
 # DB_PASSWORD=
 ```
 ## Migration
+Migration merupakan salah satu fitur Laravel yang berfungsi seperti `version control` untuk database. Migration merupakan suatu metode yang bisa digunakan untuk membuat skema database kita secara langsung dengan mengeksekusi kode program, bukan melalui eksekusi query SQL. Dengan menggunakan migration, kita menggantikan query SQL dengan kode program PHP untuk membuat skema database kita.
 
 ## Eloquent ORM
 
