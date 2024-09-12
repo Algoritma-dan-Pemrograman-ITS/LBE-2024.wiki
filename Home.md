@@ -15,4 +15,4 @@
 * CRUD
 
 ### Final Project
-* [Kunjing disini](https://github.com/Algoritma-dan-Pemrograman-ITS/LBE-2024/wiki/Final-Project)
+* [Kunjungi disini](https://github.com/Algoritma-dan-Pemrograman-ITS/LBE-2024/wiki/Final-Project)
