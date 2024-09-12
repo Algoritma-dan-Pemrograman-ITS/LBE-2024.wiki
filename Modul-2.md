@@ -3,9 +3,6 @@ Hari ini kita akan mencoba membuat sebuah website blog
 * terdapat beberapa kategori, contoh blog tentang programming dengan kategori: web development, game development, competitive programming, cyber security
 * relasi 1:N pada post dengan category
 
-## Membuat Proyek
-* 
-
 ## Connect Database sqlite
 1. Pastikan terdapat file <code>database/database.sqlite</code>
 2. Lakukan konfigurasi pada <code>.env</code> jika menggunakan .sqlite
