@@ -1,3 +1,34 @@
+## Routing
+
+Sebelum masuk ke dalam MVC, kita harus mengetahui konsep routing. Setiap request alamat yang kita masukkan ke browser, akan direspon oleh server sesuai dengan response yang telah kita buat di dalam routing. Dalam laravel (secara default), routing web akan berada di  file `routes/web.php`
+
+![image](https://user-images.githubusercontent.com/79054230/222957060-073dbf8b-5df9-4fe6-9bdb-099c724c7e39.png)
+
+Kita dapat me-return apapun untuk meresponse dari request URI yang diminta. Contohnya adalah gambar di atas yang akan me-return **welcome view** saat kita melakukan request dengan URI `/`. Dia akan mencari file `welcome` pada folder `resources/views`, dan menampilk
+
+Kita juga dapat me-return string, untuk itu, cobalah copy syntax berikut dan letakkan di bawah routing `/` di file `web.php` kita dan hasilnya adalah sebagai berikut.
+
+Kita juga dapat me-return string, untuk itu, cobalah copy syntax berikut dan letakkan di bawah routing `/` di file `web.php` kita dan hasilnya adalah sebagai berikut.
+
+```php
+Route::get('/test', function () {
+    return "Testing routing";
+});
+```
+
+Lalu, bukalah browser dan arahkan ke URI `http://127.0.0.1:8000/test`
+
+Kita dapat melakukan request dengan method-method di bawah ini:
+
+```php
+Route::get($uri, $callback);
+Route::post($uri, $callback);
+Route::put($uri, $callback);
+Route::patch($uri, $callback);
+Route::delete($uri, $callback);
+Route::options($uri, $callback);
+```
+
 ## Konsep MVC (Model - View - Controller)
 
 <img src="https://user-images.githubusercontent.com/79054230/222879965-1afa3b4f-0e7d-41c6-81c3-d6c8fd72e8db.png" alt="gambar mvc" width="60%" height="60%">
@@ -104,36 +135,7 @@ Ada beberapa folder yang perlu kita perhatikan yang berkaitan dengan konsep MVC:
 
 `public` → folder public
 
-## Routing
 
-Sebelum masuk ke dalam MVC, kita harus mengetahui konsep routing. Setiap request alamat yang kita masukkan ke browser, akan direspon oleh server sesuai dengan response yang telah kita buat di dalam routing. Dalam laravel (secara default), routing web akan berada di  file `routes/web.php`
-
-![image](https://user-images.githubusercontent.com/79054230/222957060-073dbf8b-5df9-4fe6-9bdb-099c724c7e39.png)
-
-Kita dapat me-return apapun untuk meresponse dari request URI yang diminta. Contohnya adalah gambar di atas yang akan me-return **welcome view** saat kita melakukan request dengan URI `/`. Dia akan mencari file `welcome` pada folder `resources/views`, dan menampilk
-
-Kita juga dapat me-return string, untuk itu, cobalah copy syntax berikut dan letakkan di bawah routing `/` di file `web.php` kita dan hasilnya adalah sebagai berikut.
-
-Kita juga dapat me-return string, untuk itu, cobalah copy syntax berikut dan letakkan di bawah routing `/` di file `web.php` kita dan hasilnya adalah sebagai berikut.
-
-```php
-Route::get('/test', function () {
-    return "Testing routing";
-});
-```
-
-Lalu, bukalah browser dan arahkan ke URI `http://127.0.0.1:8000/test`
-
-Kita dapat melakukan request dengan method-method di bawah ini:
-
-```php
-Route::get($uri, $callback);
-Route::post($uri, $callback);
-Route::put($uri, $callback);
-Route::patch($uri, $callback);
-Route::delete($uri, $callback);
-Route::options($uri, $callback);
-```
 
 # View
 
